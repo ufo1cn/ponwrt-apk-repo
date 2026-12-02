@@ -7,8 +7,8 @@
   "source_workflow": "fw-all.yml",
   "commit": "40ea502aca1438f73f3933a711813a8d3246a7fe",
   "kernel_version": "6.18.60",
-  "kernel_config_hash": "",
-  "kmod_vermagic": "",
+  "kernel_config_hash": "95e36931f2a66d3469cc9965e5fe622e",
+  "kmod_vermagic": "6.18.60 SMP mod_unload aarch64",
   "built_at": "2026-12-02T15:17:58Z",
   "sysupgrade": {
     "name": "ponwrt-airoha-an7581-znxt_zn504xg-d-squashfs-sysupgrade.itb",
@@ -17,7 +17,8 @@
     "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-znxt_zn504xg-d-r68-40ea502/ponwrt-airoha-an7581-znxt_zn504xg-d-squashfs-sysupgrade.itb"
   },
   "apk_repo": {
-    "base": "aarch64_cortex-a53/ponwrt-k6.18.60"
+    "base": "aarch64_cortex-a53/ponwrt-k6.18.60",
+    "kernel": "aarch64_cortex-a53/ponwrt-k6.18.60-95e36931"
   },
   "manifest": {
     "name": "manifest-znxt_zn504xg-d.json",
