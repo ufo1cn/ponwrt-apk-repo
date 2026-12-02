@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "device": "znxt_zn504xg-d",
-  "tag": "fw-znxt_zn504xg-d-r62-e79fa5d",
-  "run": 62,
-  "source_run_id": 46288448926,
+  "tag": "fw-znxt_zn504xg-d-r65-01de0d9",
+  "run": 65,
+  "source_run_id": 46599837597,
   "source_workflow": "fw-all.yml",
-  "commit": "e79fa5dcb1bc36eb76214948150267544225ae51",
+  "commit": "01de0d96573ffa31aa0fc371f74961d2ac4963a0",
   "kernel_version": "6.18.60",
-  "built_at": "2026-11-29T17:22:57Z",
+  "built_at": "2026-12-01T07:47:14Z",
   "sysupgrade": {
     "name": "ponwrt-airoha-an7581-znxt_zn504xg-d-squashfs-sysupgrade.itb",
-    "sha256": "e2fb620ce52fc5613719f148e5f892d58a3268079a4f420ad45dc5e0680ffd33",
-    "size": 65409282,
-    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-znxt_zn504xg-d-r62-e79fa5d/ponwrt-airoha-an7581-znxt_zn504xg-d-squashfs-sysupgrade.itb"
+    "sha256": "b844501c35b2c473a292c73134a438e09a3df9a2267e5ad07d094185cee53b83",
+    "size": 65429762,
+    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-znxt_zn504xg-d-r65-01de0d9/ponwrt-airoha-an7581-znxt_zn504xg-d-squashfs-sysupgrade.itb"
   },
   "manifest": {
     "name": "manifest-znxt_zn504xg-d.json",
-    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-znxt_zn504xg-d-r62-e79fa5d/manifest-znxt_zn504xg-d.json"
+    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-znxt_zn504xg-d-r65-01de0d9/manifest-znxt_zn504xg-d.json"
   }
 }
