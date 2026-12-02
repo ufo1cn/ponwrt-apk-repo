@@ -7,8 +7,8 @@
   "source_workflow": "fw-all.yml",
   "commit": "40ea502aca1438f73f3933a711813a8d3246a7fe",
   "kernel_version": "6.18.60",
-  "kernel_config_hash": "",
-  "kmod_vermagic": "",
+  "kernel_config_hash": "f0491485ddac9acc09adc8acdb1bdff8",
+  "kmod_vermagic": "6.18.60 SMP mod_unload aarch64",
   "built_at": "2026-12-02T15:17:32Z",
   "sysupgrade": {
     "name": "ponwrt-airoha-an7581-fiberhome_hg5585f-ct-squashfs-sysupgrade.itb",
@@ -17,7 +17,8 @@
     "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-fiberhome_hg5585f-ct-wed-r68-40ea502/ponwrt-airoha-an7581-fiberhome_hg5585f-ct-squashfs-sysupgrade.itb"
   },
   "apk_repo": {
-    "base": "aarch64_cortex-a53/ponwrt-k6.18.60"
+    "base": "aarch64_cortex-a53/ponwrt-k6.18.60",
+    "kernel": "aarch64_cortex-a53/ponwrt-k6.18.60-f0491485"
   },
   "manifest": {
     "name": "manifest-fiberhome_hg5585f-ct.json",
