@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "device": "fiberhome_hg5585f-ct-usb-sfp",
-  "tag": "fw-fiberhome_hg5585f-ct-usb-sfp-r68-40ea502",
-  "run": 68,
-  "source_run_id": 46911648420,
+  "tag": "fw-fiberhome_hg5585f-ct-usb-sfp-r74-c1a74e6",
+  "run": 74,
+  "source_run_id": 47279633931,
   "source_workflow": "fw-all.yml",
-  "commit": "40ea502aca1438f73f3933a711813a8d3246a7fe",
+  "commit": "c1a74e64b64fe9aa5ff739e3082f79f2f5de89ad",
   "kernel_version": "6.18.60",
   "kernel_config_hash": "95e36931f2a66d3469cc9965e5fe622e",
   "kmod_vermagic": "6.18.60 SMP mod_unload aarch64",
-  "built_at": "2026-12-02T15:17:58Z",
+  "built_at": "2026-12-04T06:23:52Z",
   "sysupgrade": {
     "name": "ponwrt-airoha-an7581-fiberhome_hg5585f-ct-usb-sfp-squashfs-sysupgrade.itb",
-    "sha256": "848ce8ad4c0e23ce2c3571b16e68d8efa1c0e30cb01259d126d0f1c3da794eb8",
-    "size": 65425717,
-    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-fiberhome_hg5585f-ct-usb-sfp-r68-40ea502/ponwrt-airoha-an7581-fiberhome_hg5585f-ct-usb-sfp-squashfs-sysupgrade.itb"
+    "sha256": "f84aaa5932c1147c7b31a419c01a2c7efebcdceac58fbbb5fa52861134e7b9ba",
+    "size": 65429813,
+    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-fiberhome_hg5585f-ct-usb-sfp-r74-c1a74e6/ponwrt-airoha-an7581-fiberhome_hg5585f-ct-usb-sfp-squashfs-sysupgrade.itb"
   },
   "apk_repo": {
     "base": "aarch64_cortex-a53/ponwrt-k6.18.60",
