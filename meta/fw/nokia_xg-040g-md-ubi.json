@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "device": "nokia_xg-040g-md-ubi",
-  "tag": "fw-nokia_xg-040g-md-ubi-r74-c1a74e6",
-  "run": 74,
-  "source_run_id": 47279633931,
+  "tag": "fw-nokia_xg-040g-md-ubi-r75-633ffa6",
+  "run": 75,
+  "source_run_id": 47308645924,
   "source_workflow": "fw-all.yml",
-  "commit": "c1a74e64b64fe9aa5ff739e3082f79f2f5de89ad",
+  "commit": "633ffa6eecc739178c156a3572635c6af97f1cff",
   "kernel_version": "6.18.60",
   "kernel_config_hash": "95e36931f2a66d3469cc9965e5fe622e",
   "kmod_vermagic": "6.18.60 SMP mod_unload aarch64",
-  "built_at": "2026-12-04T06:23:52Z",
+  "built_at": "2026-12-04T09:45:07Z",
   "sysupgrade": {
     "name": "ponwrt-airoha-an7581-nokia_xg-040g-md-ubi-squashfs-sysupgrade.itb",
-    "sha256": "37022c1981e01b977fa5b84c78b620ae4cffe277b7bb215e1dcb98278c55fff7",
+    "sha256": "15cc206f289c5fff69ab900a2ecf7b2603f5ec4fabab7084b8741977d6b13217",
     "size": 65437997,
-    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-nokia_xg-040g-md-ubi-r74-c1a74e6/ponwrt-airoha-an7581-nokia_xg-040g-md-ubi-squashfs-sysupgrade.itb"
+    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-nokia_xg-040g-md-ubi-r75-633ffa6/ponwrt-airoha-an7581-nokia_xg-040g-md-ubi-squashfs-sysupgrade.itb"
   },
   "apk_repo": {
     "base": "aarch64_cortex-a53/ponwrt-k6.18.60",
@@ -22,6 +22,6 @@
   },
   "manifest": {
     "name": "manifest-nokia_xg-040g-md-ubi.json",
-    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-nokia_xg-040g-md-ubi-r74-c1a74e6/manifest-nokia_xg-040g-md-ubi.json"
+    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-nokia_xg-040g-md-ubi-r75-633ffa6/manifest-nokia_xg-040g-md-ubi.json"
   }
 }
