@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "device": "fiberhome_hg5382a",
-  "tag": "fw-fiberhome_hg5382a-r75-633ffa6",
-  "run": 75,
-  "source_run_id": 47308645924,
+  "tag": "fw-fiberhome_hg5382a-r76-5686191",
+  "run": 76,
+  "source_run_id": 47439580979,
   "source_workflow": "fw-all.yml",
-  "commit": "633ffa6eecc739178c156a3572635c6af97f1cff",
+  "commit": "56861915b5c755dda67af5f49f4e6c29038f8c83",
   "kernel_version": "6.18.60",
   "kernel_config_hash": "95e36931f2a66d3469cc9965e5fe622e",
   "kmod_vermagic": "6.18.60 SMP mod_unload aarch64",
-  "built_at": "2026-12-04T09:45:07Z",
+  "built_at": "2026-12-04T22:46:37Z",
   "sysupgrade": {
     "name": "ponwrt-airoha-an7581-fiberhome_hg5382a-squashfs-sysupgrade.itb",
-    "sha256": "8c8fdb0cad1d4139fea33989196a3f310b5fd50c4a926889091c6f8ea44389cc",
+    "sha256": "db752c6d35a1ca606ac60e2dfd5d195e775fffee194ca2b0f951c30c5a9cbc70",
     "size": 57667848,
-    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-fiberhome_hg5382a-r75-633ffa6/ponwrt-airoha-an7581-fiberhome_hg5382a-squashfs-sysupgrade.itb"
+    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-fiberhome_hg5382a-r76-5686191/ponwrt-airoha-an7581-fiberhome_hg5382a-squashfs-sysupgrade.itb"
   },
   "apk_repo": {
     "base": "aarch64_cortex-a53/ponwrt-k6.18.60",
@@ -22,6 +22,6 @@
   },
   "manifest": {
     "name": "manifest-fiberhome_hg5382a.json",
-    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-fiberhome_hg5382a-r75-633ffa6/manifest-fiberhome_hg5382a.json"
+    "url": "https://github.com/ufo1cn/ponwrt-apk-repo/releases/download/fw-fiberhome_hg5382a-r76-5686191/manifest-fiberhome_hg5382a.json"
   }
 }
